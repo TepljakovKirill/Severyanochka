@@ -1,0 +1,30 @@
+@use "./styles/main.scss" as *;
+@use "./styles/breakpoints" as *;
+
+html,
+body {
+  font-size: 16px;
+  font-weight: 300;
+  font-family: var(--font-rubik);
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px; 
+  margin: 0 auto;
+  padding: 0 16px;
+
+  @include breakpoint('tablet') {
+    padding: 0 12px;
+  }
+
+  @include breakpoint('mobile') {
+    padding: 0 8px;
+  }
+}
